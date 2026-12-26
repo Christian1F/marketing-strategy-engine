@@ -1,0 +1,24 @@
+{
+  "note": "SAMPLE DATA written for this public repo. The production version is private. Placeholder wording to show how the template fills in. Not legal advice and not for real use.",
+  "provider": "Five Legacy Solutions L.L.C.",
+  "governing_state": "Georgia",
+  "notice_days": 30,
+  "approval_days": 5,
+  "late_days": 15,
+  "terms": {
+    "Foundation (60-Day)": "60 days",
+    "Launch (90-Day)": "90 days",
+    "Growth (6-Month)": "6 months",
+    "Legacy (12-Month)": "12 months"
+  },
+  "clauses": [
+    {
+      "title": "Services (sample)",
+      "text": "Provider delivers the {package} services to {client}."
+    },
+    {
+      "title": "Fees (sample)",
+      "text": "{client} pays {price}, on this schedule: {schedule}."
+    }
+  ]
+}

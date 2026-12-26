@@ -1,0 +1,231 @@
+{
+  "source": "SAMPLE DATA written for this public repo. The production version is private. That one has 210 checkpoints in 20 categories.",
+  "scale": {
+    "0": "missing",
+    "1": "exists but weak or inconsistent",
+    "2": "in place and working"
+  },
+  "categories": [
+    {
+      "number": 1,
+      "name": "Brand Basics",
+      "part": "A",
+      "scope": "fix",
+      "engagements": [
+        "Foundation"
+      ],
+      "one_time_projects": [
+        "Brand Identity"
+      ],
+      "max_points": 6,
+      "checkpoints": [
+        {
+          "number": 1,
+          "checkpoint": "One-sentence description of what you do and for whom"
+        },
+        {
+          "number": 2,
+          "checkpoint": "Logo files in usable formats"
+        },
+        {
+          "number": 3,
+          "checkpoint": "Consistent colors and fonts"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Website",
+      "part": "A",
+      "scope": "fix",
+      "engagements": [
+        "Foundation"
+      ],
+      "one_time_projects": [
+        "Website"
+      ],
+      "max_points": 8,
+      "checkpoints": [
+        {
+          "number": 13,
+          "checkpoint": "Site works well on a phone"
+        },
+        {
+          "number": 14,
+          "checkpoint": "Phone number is a tappable link"
+        },
+        {
+          "number": 15,
+          "checkpoint": "Contact or quote form"
+        },
+        {
+          "number": 16,
+          "checkpoint": "Online booking"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Local Search",
+      "part": "A",
+      "scope": "fix",
+      "engagements": [
+        "Launch"
+      ],
+      "one_time_projects": [
+        "Local SEO"
+      ],
+      "max_points": 8,
+      "checkpoints": [
+        {
+          "number": 25,
+          "checkpoint": "Google Business Profile is complete"
+        },
+        {
+          "number": 26,
+          "checkpoint": "Name, address and phone match everywhere"
+        },
+        {
+          "number": 27,
+          "checkpoint": "Customers are asked for reviews"
+        },
+        {
+          "number": 28,
+          "checkpoint": "A page for each main service"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Lead Capture",
+      "part": "A",
+      "scope": "fix",
+      "engagements": [
+        "Launch"
+      ],
+      "one_time_projects": [
+        "Lead Magnet"
+      ],
+      "max_points": 6,
+      "checkpoints": [
+        {
+          "number": 49,
+          "checkpoint": "An offer that gives people a reason to reach out"
+        },
+        {
+          "number": 50,
+          "checkpoint": "Referral program"
+        },
+        {
+          "number": 51,
+          "checkpoint": "Paid ads with a set budget"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Follow-Up",
+      "part": "A",
+      "scope": "fix",
+      "engagements": [
+        "Launch"
+      ],
+      "one_time_projects": [
+        "Follow-Up"
+      ],
+      "max_points": 6,
+      "checkpoints": [
+        {
+          "number": 68,
+          "checkpoint": "New leads get a reply the same day"
+        },
+        {
+          "number": 69,
+          "checkpoint": "Past customers get reminders"
+        },
+        {
+          "number": 70,
+          "checkpoint": "Missed calls get an automatic text"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Tools & Tracking",
+      "part": "A",
+      "scope": "fix",
+      "engagements": [
+        "Growth"
+      ],
+      "one_time_projects": [
+        "Tech Stack"
+      ],
+      "max_points": 6,
+      "checkpoints": [
+        {
+          "number": 89,
+          "checkpoint": "One place that holds every customer record"
+        },
+        {
+          "number": 90,
+          "checkpoint": "Website analytics"
+        },
+        {
+          "number": 91,
+          "checkpoint": "Every lead's source is recorded"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Sales Process",
+      "part": "B",
+      "scope": "fix",
+      "engagements": [
+        "Growth"
+      ],
+      "one_time_projects": [
+        "Sales Enablement"
+      ],
+      "max_points": 6,
+      "checkpoints": [
+        {
+          "number": 111,
+          "checkpoint": "Written quotes"
+        },
+        {
+          "number": 112,
+          "checkpoint": "Follow-up on open quotes"
+        },
+        {
+          "number": 113,
+          "checkpoint": "Offer for business accounts"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Finance & Legal Basics",
+      "part": "B",
+      "scope": "refer_out",
+      "engagements": [],
+      "one_time_projects": [],
+      "refer_to": "a CPA or attorney",
+      "max_points": 6,
+      "checkpoints": [
+        {
+          "number": 201,
+          "checkpoint": "Separate business bank account"
+        },
+        {
+          "number": 202,
+          "checkpoint": "Monthly bookkeeping"
+        },
+        {
+          "number": 203,
+          "checkpoint": "Insurance reviewed yearly"
+        }
+      ]
+    }
+  ]
+}

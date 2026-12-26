@@ -1,0 +1,27 @@
+number,category,checkpoint,score,notes,by
+1,1. Brand Basics,One-sentence description of what you do and for whom,1,"Owner can say it, but nothing is written",you
+2,1. Brand Basics,Logo files in usable formats,1,Small image file only,you
+3,1. Brand Basics,Consistent colors and fonts,0,,you
+13,2. Website,Site works well on a phone,0,No website yet,you
+14,2. Website,Phone number is a tappable link,0,No website yet,you
+15,2. Website,Contact or quote form,0,No website yet,you
+16,2. Website,Online booking,0,Booking is by phone,you
+25,3. Local Search,Google Business Profile is complete,1,"Profile exists, few photos",you
+26,3. Local Search,"Name, address and phone match everywhere",1,,you
+27,3. Local Search,Customers are asked for reviews,1,"18 reviews, asks now and then",you
+28,3. Local Search,A page for each main service,0,No website yet,you
+49,4. Lead Capture,An offer that gives people a reason to reach out,0,,you
+50,4. Lead Capture,Referral program,0,"Word of mouth only, nothing formal",you
+51,4. Lead Capture,Paid ads with a set budget,0,"Boosted posts, no results",you
+68,5. Follow-Up,New leads get a reply the same day,1,Replies between cleanings,you
+69,5. Follow-Up,Past customers get reminders,0,,you
+70,5. Follow-Up,Missed calls get an automatic text,0,,you
+89,6. Tools & Tracking,One place that holds every customer record,0,Contacts live in a phone,you
+90,6. Tools & Tracking,Website analytics,0,,you
+91,6. Tools & Tracking,Every lead's source is recorded,0,,you
+111,7. Sales Process,Written quotes,1,Gives a flat price by text,you
+112,7. Sales Process,Follow-up on open quotes,0,,you
+113,7. Sales Process,Offer for business accounts,0,"Wants office accounts, no offer yet",you
+201,8. Finance & Legal Basics,Separate business bank account,2,,you
+202,8. Finance & Legal Basics,Monthly bookkeeping,0,Behind on the books,you
+203,8. Finance & Legal Basics,Insurance reviewed yearly,0,,you

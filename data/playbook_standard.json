@@ -1,0 +1,37 @@
+{
+  "note": "SAMPLE DATA written for this public repo. The production version is private. These steps are added to every playbook by code.",
+  "steps": [
+    {
+      "phase": "first",
+      "task": "Kickoff call",
+      "how": "Review the plan and collect logins in one call.",
+      "owner": "FLS + client",
+      "deliverable": "Access list complete",
+      "done_when": "Every login works"
+    },
+    {
+      "phase": "first",
+      "task": "Record the starting numbers",
+      "how": "Save today's calls, reviews and jobs so progress can be measured.",
+      "owner": "FLS",
+      "deliverable": "Baseline saved",
+      "done_when": "Baseline is in the client's intake"
+    },
+    {
+      "phase": "every",
+      "task": "Weekly check-in",
+      "how": "Send a short update: done, next, needed.",
+      "owner": "FLS + client",
+      "deliverable": "Update sent",
+      "done_when": "Owner has replied"
+    },
+    {
+      "phase": "last",
+      "task": "Results review",
+      "how": "Compare today's numbers with the starting numbers.",
+      "owner": "FLS",
+      "deliverable": "Before and after summary",
+      "done_when": "Summary shared with the owner"
+    }
+  ]
+}

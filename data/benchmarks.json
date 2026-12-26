@@ -1,0 +1,10 @@
+{
+  "_how_to_use": [
+    "Verified numbers FLS reuses for every client in an industry, so the AI stops estimating them.",
+    "Add drafts with: python benchmarks.py save clients/<client>",
+    "Then check each number against a real source, fill in source, and put today's date in verified_on.",
+    "An entry with an empty verified_on is ignored. match: words that appear in a client's intake industry."
+  ],
+  "industries": [],
+  "tool_prices": {}
+}

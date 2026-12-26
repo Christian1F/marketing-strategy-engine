@@ -1,0 +1,257 @@
+{
+  "total": 9,
+  "max_total": 52,
+  "percent": 17,
+  "not_applicable": 0,
+  "local_presence": true,
+  "part_a": 6,
+  "part_b": 3,
+  "unscored": 0,
+  "band_meaning": "The basics need work",
+  "recommended_package": "Foundation (60-Day)",
+  "recommended_also": null,
+  "proposal_options": [
+    "Entry: one add-on project chosen for this client (see the strategy brief)",
+    "Recommended: Foundation (60-Day)",
+    "Stretch: Launch (90-Day)"
+  ],
+  "addon_candidates": [
+    "Lead Magnet project: 4. Lead Capture at 0%",
+    "Tech Stack project: 6. Tools & Tracking at 0%",
+    "Follow-Up project: 5. Follow-Up at 17%",
+    "Sales Enablement project: 7. Sales Process at 17%",
+    "Local SEO project: 3. Local Search at 38%"
+  ],
+  "referrals": [
+    "Finance & Legal Basics (33%) -> refer to a CPA or attorney"
+  ],
+  "lowest_three": [
+    "2. Website (0%)",
+    "4. Lead Capture (0%)",
+    "6. Tools & Tracking (0%)"
+  ],
+  "strongest_three": [
+    "3. Local Search (38%)",
+    "1. Brand Basics (33%)",
+    "8. Finance & Legal Basics (33%)"
+  ],
+  "categories": [
+    {
+      "number": 1,
+      "name": "Brand Basics",
+      "part": "A",
+      "scope": "fix",
+      "points": 2,
+      "max_points": 6,
+      "percent": 33,
+      "not_applicable": [],
+      "missing": [
+        "#3 Consistent colors and fonts"
+      ],
+      "weak": [
+        "#1 One-sentence description of what you do and for whom",
+        "#2 Logo files in usable formats"
+      ],
+      "notes": [
+        "#1 One-sentence description of what you do and for whom: Owner can say it, but nothing is written",
+        "#2 Logo files in usable formats: Small image file only"
+      ],
+      "one_time_projects": [
+        "Brand Identity"
+      ],
+      "engagements": [
+        "Foundation"
+      ],
+      "refer_to": null
+    },
+    {
+      "number": 2,
+      "name": "Website",
+      "part": "A",
+      "scope": "fix",
+      "points": 0,
+      "max_points": 8,
+      "percent": 0,
+      "not_applicable": [],
+      "missing": [
+        "#13 Site works well on a phone",
+        "#14 Phone number is a tappable link",
+        "#15 Contact or quote form",
+        "#16 Online booking"
+      ],
+      "weak": [],
+      "notes": [
+        "#13 Site works well on a phone: No website yet",
+        "#14 Phone number is a tappable link: No website yet",
+        "#15 Contact or quote form: No website yet",
+        "#16 Online booking: Booking is by phone"
+      ],
+      "one_time_projects": [
+        "Website"
+      ],
+      "engagements": [
+        "Foundation"
+      ],
+      "refer_to": null
+    },
+    {
+      "number": 3,
+      "name": "Local Search",
+      "part": "A",
+      "scope": "fix",
+      "points": 3,
+      "max_points": 8,
+      "percent": 38,
+      "not_applicable": [],
+      "missing": [
+        "#28 A page for each main service"
+      ],
+      "weak": [
+        "#25 Google Business Profile is complete",
+        "#26 Name, address and phone match everywhere",
+        "#27 Customers are asked for reviews"
+      ],
+      "notes": [
+        "#25 Google Business Profile is complete: Profile exists, few photos",
+        "#27 Customers are asked for reviews: 18 reviews, asks now and then",
+        "#28 A page for each main service: No website yet"
+      ],
+      "one_time_projects": [
+        "Local SEO"
+      ],
+      "engagements": [
+        "Launch"
+      ],
+      "refer_to": null
+    },
+    {
+      "number": 4,
+      "name": "Lead Capture",
+      "part": "A",
+      "scope": "fix",
+      "points": 0,
+      "max_points": 6,
+      "percent": 0,
+      "not_applicable": [],
+      "missing": [
+        "#49 An offer that gives people a reason to reach out",
+        "#50 Referral program",
+        "#51 Paid ads with a set budget"
+      ],
+      "weak": [],
+      "notes": [
+        "#50 Referral program: Word of mouth only, nothing formal",
+        "#51 Paid ads with a set budget: Boosted posts, no results"
+      ],
+      "one_time_projects": [
+        "Lead Magnet"
+      ],
+      "engagements": [
+        "Launch"
+      ],
+      "refer_to": null
+    },
+    {
+      "number": 5,
+      "name": "Follow-Up",
+      "part": "A",
+      "scope": "fix",
+      "points": 1,
+      "max_points": 6,
+      "percent": 17,
+      "not_applicable": [],
+      "missing": [
+        "#69 Past customers get reminders",
+        "#70 Missed calls get an automatic text"
+      ],
+      "weak": [
+        "#68 New leads get a reply the same day"
+      ],
+      "notes": [
+        "#68 New leads get a reply the same day: Replies between cleanings"
+      ],
+      "one_time_projects": [
+        "Follow-Up"
+      ],
+      "engagements": [
+        "Launch"
+      ],
+      "refer_to": null
+    },
+    {
+      "number": 6,
+      "name": "Tools & Tracking",
+      "part": "A",
+      "scope": "fix",
+      "points": 0,
+      "max_points": 6,
+      "percent": 0,
+      "not_applicable": [],
+      "missing": [
+        "#89 One place that holds every customer record",
+        "#90 Website analytics",
+        "#91 Every lead's source is recorded"
+      ],
+      "weak": [],
+      "notes": [
+        "#89 One place that holds every customer record: Contacts live in a phone"
+      ],
+      "one_time_projects": [
+        "Tech Stack"
+      ],
+      "engagements": [
+        "Growth"
+      ],
+      "refer_to": null
+    },
+    {
+      "number": 7,
+      "name": "Sales Process",
+      "part": "B",
+      "scope": "fix",
+      "points": 1,
+      "max_points": 6,
+      "percent": 17,
+      "not_applicable": [],
+      "missing": [
+        "#112 Follow-up on open quotes",
+        "#113 Offer for business accounts"
+      ],
+      "weak": [
+        "#111 Written quotes"
+      ],
+      "notes": [
+        "#111 Written quotes: Gives a flat price by text",
+        "#113 Offer for business accounts: Wants office accounts, no offer yet"
+      ],
+      "one_time_projects": [
+        "Sales Enablement"
+      ],
+      "engagements": [
+        "Growth"
+      ],
+      "refer_to": null
+    },
+    {
+      "number": 8,
+      "name": "Finance & Legal Basics",
+      "part": "B",
+      "scope": "refer_out",
+      "points": 2,
+      "max_points": 6,
+      "percent": 33,
+      "not_applicable": [],
+      "missing": [
+        "#202 Monthly bookkeeping",
+        "#203 Insurance reviewed yearly"
+      ],
+      "weak": [],
+      "notes": [
+        "#202 Monthly bookkeeping: Behind on the books"
+      ],
+      "one_time_projects": [],
+      "engagements": [],
+      "refer_to": "a CPA or attorney"
+    }
+  ]
+}

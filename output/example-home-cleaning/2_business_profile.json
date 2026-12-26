@@ -1,0 +1,56 @@
+{
+  "business_name": "Example Home Cleaning",
+  "one_line_summary": "A home and small office cleaning service across Metro Atlanta.",
+  "industry": "Home cleaning",
+  "service_area": "Metro Atlanta, GA",
+  "offers": [
+    {
+      "name": "Recurring home cleaning",
+      "description": "Weekly or biweekly",
+      "price_note": "From $140"
+    },
+    {
+      "name": "Deep cleaning",
+      "description": "Top to bottom",
+      "price_note": "From $260"
+    },
+    {
+      "name": "Move-out cleaning",
+      "description": "Empty homes and apartments",
+      "price_note": null
+    },
+    {
+      "name": "Office cleaning",
+      "description": "Small offices, after hours",
+      "price_note": null
+    }
+  ],
+  "business_goals": [
+    "20 more homes on a recurring schedule",
+    "3 office accounts",
+    "50 Google reviews"
+  ],
+  "known_competitors": [
+    "National cleaning franchises",
+    "Independent cleaners"
+  ],
+  "constraints": [
+    "Marketing budget of $1,500-$2,500 per month",
+    "Wants results before March"
+  ],
+  "current_state": "Good reviews and happy customers, but no website and no way to book online (#13, #16).",
+  "assumptions_to_verify": [
+    {
+      "field": "service_radius",
+      "question": "Is 20 miles the farthest you travel for a cleaning?",
+      "suggested_answer": "Yes, 20 miles",
+      "if_different": "Redraw the service area on the profile and the service pages"
+    },
+    {
+      "field": "weekly_capacity",
+      "question": "Can you handle 25 cleanings a week without hiring?",
+      "suggested_answer": "Yes, 25 a week",
+      "if_different": "Slow the campaign down so calls don't go unanswered"
+    }
+  ]
+}

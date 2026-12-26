@@ -1,0 +1,45 @@
+Assumptions to verify: Example Home Cleaning
+4 questions for the client, 0 lower-impact assumptions kept as-is, 1 for FLS to research.
+
+Answer the questions in clients/example-home-cleaning/answers.txt (yes, no, or the real answer), then run
+python run.py again. Answers are written into intake.json for you and never asked again.
+This file is rebuilt every run.
+
+========================================================================
+SERVICE_RADIUS   (now: (empty))
+
+[ ] Is 20 miles the farthest you travel for a cleaning?
+    plan assumes: Yes, 20 miles
+    if not: Redraw the service area on the profile and the service pages
+    flagged by: Industry, Business
+
+========================================================================
+WEEKLY_CAPACITY   (now: (empty))
+
+[ ] Can you handle 25 cleanings a week without hiring?
+    plan assumes: Yes, 25 a week
+    if not: Slow the campaign down so calls don't go unanswered
+    flagged by: Business
+
+========================================================================
+PAYMENT_TERMS   (now: (empty))
+
+[ ] Can you invoice business customers monthly?
+    plan assumes: Yes, monthly invoices
+    if not: Lead the office offer with pay-per-visit instead
+    flagged by: Customer
+
+========================================================================
+TOOLS_IN_USE   (now: (empty))
+
+[ ] Do you use any booking or CRM software today?
+    plan assumes: No, just a phone calendar
+    if not: Connect the new site to it instead of adding a tool
+    flagged by: Brief
+
+========================================================================
+FLS RESEARCH: check these yourself. Record verified numbers in
+data/benchmarks.json (python benchmarks.py save clients/<client>) and they stop showing up.
+
+[ ] Confirm current price for: Example CRM (to confirm); Example Site Builder (to confirm); Example Call Tracker (to confirm).
+

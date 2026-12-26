@@ -1,0 +1,32 @@
+[
+  {
+    "category": 1,
+    "weight": "low",
+    "why": "Customers already trust the owner's word"
+  },
+  {
+    "category": 2,
+    "weight": "high",
+    "why": "Google searchers have nowhere to land or book"
+  },
+  {
+    "category": 3,
+    "weight": "high",
+    "why": "They want calls from Google and 50 reviews"
+  },
+  {
+    "category": 4,
+    "weight": "normal",
+    "why": "Referrals suit a word-of-mouth business"
+  },
+  {
+    "category": 5,
+    "weight": "high",
+    "why": "Recurring visits are their first goal"
+  },
+  {
+    "category": 6,
+    "weight": "low",
+    "why": "Matters once more leads come in"
+  }
+]

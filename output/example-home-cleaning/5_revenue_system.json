@@ -1,0 +1,171 @@
+{
+  "summary": "People find the business on Google, book on the website or call, get a reply right away, and come back for their next cleaning.",
+  "engine": [
+    {
+      "stage": "Traffic & discovery",
+      "current_state": "The Google profile is thin (#25)",
+      "actions": [
+        "Complete the profile",
+        "Run a small search ad test"
+      ],
+      "hands_off_to": "Clicks go to the website or a call",
+      "phase": "Phase 1: Foundation",
+      "owner": "FLS"
+    },
+    {
+      "stage": "Website & lead capture",
+      "current_state": "No website (#13)",
+      "actions": [
+        "Build a site with booking and tap-to-call"
+      ],
+      "hands_off_to": "Bookings go to the calendar",
+      "phase": "Phase 1: Foundation",
+      "owner": "FLS"
+    },
+    {
+      "stage": "CRM & lead management",
+      "current_state": "Contacts live in a phone (#89)",
+      "actions": [
+        "Move contacts into one CRM"
+      ],
+      "hands_off_to": "New leads get a follow-up",
+      "phase": "Phase 2: Repeat and office work",
+      "owner": "FLS + client"
+    },
+    {
+      "stage": "Automation & follow-up",
+      "current_state": "Missed calls get no reply (#70)",
+      "actions": [
+        "Set up missed-call text-back"
+      ],
+      "hands_off_to": "Replies turn into quotes",
+      "phase": "Phase 1: Foundation",
+      "owner": "FLS"
+    },
+    {
+      "stage": "Conversion & sales",
+      "current_state": "Prices are given up front (#111)",
+      "actions": [
+        "Follow up on open quotes"
+      ],
+      "hands_off_to": "Finished cleanings trigger a review request",
+      "phase": "Phase 2: Repeat and office work",
+      "owner": "client"
+    },
+    {
+      "stage": "Retention & reputation",
+      "current_state": "18 good reviews (#27)",
+      "actions": [
+        "Ask for a review after every cleaning",
+        "Send rebooking reminders"
+      ],
+      "hands_off_to": "Reviews bring in new searchers",
+      "phase": "Phase 1: Foundation",
+      "owner": "FLS + client"
+    },
+    {
+      "stage": "Measurement (every stage)",
+      "current_state": "Nothing is tracked (#90, #91)",
+      "actions": [
+        "Set up analytics and call tracking"
+      ],
+      "hands_off_to": "Results guide next month's work",
+      "phase": "Phase 1: Foundation",
+      "owner": "FLS"
+    }
+  ],
+  "weakest_link": "Website and lead capture: people who search have nowhere to land or book (#13, #16).",
+  "qualified_lead": "A household or small office inside the service area who needs a listed service in the next two weeks.",
+  "tracking_plan": [
+    {
+      "what": "Phone calls",
+      "how": "Call tracking number",
+      "stage": "Traffic & discovery",
+      "answers": "Which channel made the phone ring?"
+    },
+    {
+      "what": "Online bookings",
+      "how": "Analytics event on the booking page",
+      "stage": "Website & lead capture",
+      "answers": "Does the site produce bookings?"
+    },
+    {
+      "what": "Reviews gained",
+      "how": "Google Business Profile",
+      "stage": "Retention & reputation",
+      "answers": "Are we on pace for 50?"
+    }
+  ],
+  "kpi_scorecard": [
+    {
+      "metric": "Calls from Google",
+      "area": "Traffic",
+      "baseline": "start tracking",
+      "target": "Growing every month",
+      "review": "weekly"
+    },
+    {
+      "metric": "Cost per lead",
+      "area": "Acquisition",
+      "baseline": "start tracking",
+      "target": "Set after month 1",
+      "review": "monthly"
+    },
+    {
+      "metric": "Calls that become bookings",
+      "area": "Conversion",
+      "baseline": "start tracking",
+      "target": "Set after month 1",
+      "review": "monthly"
+    },
+    {
+      "metric": "Repeat customers",
+      "area": "Retention",
+      "baseline": "10",
+      "target": "30",
+      "review": "monthly"
+    },
+    {
+      "metric": "Google reviews",
+      "area": "Reputation",
+      "baseline": "18",
+      "target": "50",
+      "review": "monthly"
+    }
+  ],
+  "tech_stack": [
+    {
+      "function": "CRM",
+      "tool": "Example CRM",
+      "why": "One home for every customer",
+      "monthly_cost": "to confirm",
+      "phase": "Phase 2: Repeat and office work",
+      "system_of_record": true
+    },
+    {
+      "function": "Website and booking",
+      "tool": "Example Site Builder",
+      "why": "Pages and booking in one place",
+      "monthly_cost": "to confirm",
+      "phase": "Phase 1: Foundation",
+      "system_of_record": false
+    },
+    {
+      "function": "Call tracking",
+      "tool": "Example Call Tracker",
+      "why": "Shows where calls come from",
+      "monthly_cost": "to confirm",
+      "phase": "Phase 1: Foundation",
+      "system_of_record": false
+    }
+  ],
+  "stack_monthly_total": "to confirm",
+  "assumptions_to_verify": [
+    {
+      "field": "FLS research",
+      "question": "Confirm current price for: Example CRM (to confirm); Example Site Builder (to confirm); Example Call Tracker (to confirm).",
+      "suggested_answer": "",
+      "if_different": "Update the software total (now about to confirm/month)"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "primary_segment": {
+    "name": "Busy households",
+    "who_they_are": "Working adults who don't want to spend weekends cleaning",
+    "main_problems": [
+      "No time to clean",
+      "Uneasy about a new stranger each visit"
+    ],
+    "buying_triggers": [
+      "Guests coming",
+      "A new baby or job",
+      "Moving"
+    ],
+    "objections": [
+      "Can I trust someone in my home?"
+    ],
+    "where_they_look": [
+      "Google",
+      "Friends and coworkers"
+    ]
+  },
+  "secondary_segments": [
+    {
+      "name": "Small offices",
+      "who_they_are": "Local businesses without a cleaning crew",
+      "main_problems": [
+        "Staff end up doing the cleaning"
+      ],
+      "buying_triggers": [
+        "The current cleaner quits"
+      ],
+      "objections": [
+        "Can they invoice us?"
+      ],
+      "where_they_look": [
+        "Referrals"
+      ]
+    }
+  ],
+  "assumptions_to_verify": [
+    {
+      "field": "payment_terms",
+      "question": "Can you invoice business customers monthly?",
+      "suggested_answer": "Yes, monthly invoices",
+      "if_different": "Lead the office offer with pay-per-visit instead"
+    }
+  ]
+}

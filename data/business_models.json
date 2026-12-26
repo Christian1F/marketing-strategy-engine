@@ -1,0 +1,64 @@
+{
+  "note": "SAMPLE DATA written for this public repo. The production version is private. maybe_na lists checkpoints that often don't apply to a business type.",
+  "models": {
+    "local_service": {
+      "label": "Local service (goes to the customer)",
+      "local_presence": true,
+      "maybe_na": []
+    },
+    "local_storefront": {
+      "label": "Local storefront (customers come in)",
+      "local_presence": true,
+      "maybe_na": []
+    },
+    "restaurant_food": {
+      "label": "Restaurant, food or drink",
+      "local_presence": true,
+      "maybe_na": [
+        111,
+        112,
+        113
+      ]
+    },
+    "online_ecommerce": {
+      "label": "Online store",
+      "local_presence": false,
+      "maybe_na": [
+        14,
+        16,
+        25,
+        26,
+        70,
+        111,
+        112
+      ]
+    },
+    "b2b_services": {
+      "label": "B2B services",
+      "local_presence": false,
+      "maybe_na": [
+        25,
+        26
+      ]
+    },
+    "professional_services": {
+      "label": "Professional services",
+      "local_presence": true,
+      "maybe_na": []
+    },
+    "nonprofit": {
+      "label": "Nonprofit",
+      "local_presence": true,
+      "maybe_na": [
+        111,
+        112,
+        113
+      ]
+    },
+    "other": {
+      "label": "Other or hybrid",
+      "local_presence": true,
+      "maybe_na": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+FLS Growth Audit: Example Home Cleaning
+================================================
+Total: 9/52 (17%)   Part A: 6   Part B: 3
+Meaning: The basics need work
+
+Present these three options:
+  - Entry: one add-on project chosen for this client (see the strategy brief)
+  - Recommended: Foundation (60-Day)
+  - Stretch: Launch (90-Day)
+
+Eligible add-ons (under 50%, not in the package; the strategy brief picks
+only the ones that serve this client's goals):
+  - Lead Magnet project: 4. Lead Capture at 0%
+  - Tech Stack project: 6. Tools & Tracking at 0%
+  - Follow-Up project: 5. Follow-Up at 17%
+  - Sales Enablement project: 7. Sales Process at 17%
+  - Local SEO project: 3. Local Search at 38%
+
+Refer out:
+  - Finance & Legal Basics (33%) -> refer to a CPA or attorney
+
+Lowest three:   2. Website (0%); 4. Lead Capture (0%); 6. Tools & Tracking (0%)
+Strongest three: 3. Local Search (38%); 1. Brand Basics (33%); 8. Finance & Legal Basics (33%)
+
+By category:
+   1. Brand Basics                                2/6   33% ###
+   2. Website                                     0/8    0% 
+   3. Local Search                                3/8   38% ###
+   4. Lead Capture                                0/6    0% 
+   5. Follow-Up                                   1/6   17% #
+   6. Tools & Tracking                            0/6    0% 
+   7. Sales Process                               1/6   17% #
+   8. Finance & Legal Basics                      2/6   33% ### (refer out)

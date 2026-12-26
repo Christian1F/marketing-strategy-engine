@@ -1,0 +1,44 @@
+{
+  "industry": "Home cleaning",
+  "market_context": "People look for a cleaner when life gets busy, before guests arrive or when they move. They search nearby, read reviews and call the first one that looks trustworthy and available.",
+  "seasonality": [
+    {
+      "period": "Spring",
+      "effect": "Deep cleaning requests pick up"
+    },
+    {
+      "period": "November-December",
+      "effect": "Homes book ahead of holiday guests"
+    }
+  ],
+  "buying_cycle": "Quick for one-time cleanings, more careful for recurring visits because it means trusting someone at home.",
+  "trust_factors": [
+    "Recent reviews",
+    "Price before work starts",
+    "The same cleaner every visit"
+  ],
+  "top_channels": [
+    "Google search",
+    "Google Business Profile",
+    "Referrals"
+  ],
+  "marketing_rules_and_risks": [
+    "Don't claim eco-friendly products until they're confirmed"
+  ],
+  "competitor_patterns": [
+    "Franchises compete on brand name and often send a different cleaner each time"
+  ],
+  "content_opportunities": [
+    "Before and after photos",
+    "Short answers to common cleaning questions"
+  ],
+  "benchmarks": [],
+  "assumptions_to_verify": [
+    {
+      "field": "service_radius",
+      "question": "Do you travel up to 20 miles for a cleaning?",
+      "suggested_answer": "Yes, up to 20 miles",
+      "if_different": "Redraw the service area on the profile and the service pages"
+    }
+  ]
+}

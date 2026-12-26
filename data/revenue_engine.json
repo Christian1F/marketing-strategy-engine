@@ -1,0 +1,83 @@
+{
+  "source": "SAMPLE DATA written for this public repo. The production version is private.",
+  "principles": [
+    "Every stage hands off to the next one.",
+    "One system of record for customers.",
+    "Judge leads by the sales they produce, not by how cheap they are."
+  ],
+  "stages": [
+    {
+      "name": "Traffic & discovery",
+      "covers": "Search, ads, social, referrals",
+      "checkpoints": [
+        25,
+        28,
+        51
+      ]
+    },
+    {
+      "name": "Website & lead capture",
+      "covers": "Pages, forms, calls, booking",
+      "checkpoints": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "name": "CRM & lead management",
+      "covers": "Customer records and pipeline",
+      "checkpoints": [
+        89
+      ]
+    },
+    {
+      "name": "Automation & follow-up",
+      "covers": "Reminders and automatic replies",
+      "checkpoints": [
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "name": "Conversion & sales",
+      "covers": "Quotes and closing",
+      "checkpoints": [
+        111,
+        112,
+        113
+      ]
+    },
+    {
+      "name": "Retention & reputation",
+      "covers": "Reviews and repeat business",
+      "checkpoints": [
+        27,
+        50
+      ]
+    },
+    {
+      "name": "Measurement (every stage)",
+      "covers": "Tracking and reporting",
+      "checkpoints": [
+        90,
+        91
+      ]
+    }
+  ],
+  "metric_areas": {
+    "Traffic": "Visits, views",
+    "Acquisition": "Cost per lead",
+    "Conversion": "Lead-to-job rate",
+    "Revenue": "Average sale",
+    "Profitability": "Margin per job",
+    "Retention": "Repeat customers",
+    "Operations": "Reply time",
+    "Reputation": "Review count and rating"
+  },
+  "example_stacks": {
+    "local_service": "A CRM with scheduling, a website, a business profile, analytics and call tracking."
+  }
+}

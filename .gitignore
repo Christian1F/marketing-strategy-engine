@@ -1,0 +1,13 @@
+# Secrets
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Real client data never goes to GitHub. Only the fictional demo client is tracked.
+clients/*
+!clients/example-home-cleaning/
+output/*
+!output/example-home-cleaning/
+output/example-home-cleaning/answers_backup.txt

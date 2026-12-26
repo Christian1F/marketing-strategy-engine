@@ -1,0 +1,150 @@
+{
+  "phases": [
+    {
+      "name": "Weeks 1-4: Get found and get booked",
+      "weeks": "Weeks 1-4",
+      "goal": "Give searchers a place to land and book",
+      "steps": [
+        {
+          "task": "Kickoff call",
+          "how": "Review the plan and collect logins in one call.",
+          "owner": "FLS + client",
+          "deliverable": "Access list complete",
+          "done_when": "Every login works",
+          "checkpoints": [],
+          "standard": true
+        },
+        {
+          "task": "Record the starting numbers",
+          "how": "Save today's calls, reviews and jobs so progress can be measured.",
+          "owner": "FLS",
+          "deliverable": "Baseline saved",
+          "done_when": "Baseline is in the client's intake",
+          "checkpoints": [],
+          "standard": true
+        },
+        {
+          "task": "Publish the website",
+          "how": "One page per service, with prices and tap-to-call",
+          "owner": "FLS",
+          "deliverable": "Live website",
+          "done_when": "A test booking reaches the calendar",
+          "checkpoints": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "standard": false
+        },
+        {
+          "task": "Complete the Google profile",
+          "how": "Add services, hours, service area and 10 photos",
+          "owner": "FLS + client",
+          "deliverable": "Complete profile",
+          "done_when": "Every section is filled in",
+          "checkpoints": [
+            25
+          ],
+          "standard": false
+        },
+        {
+          "task": "Turn on missed-call text-back",
+          "how": "Reply with a booking link",
+          "owner": "FLS",
+          "deliverable": "Automatic text",
+          "done_when": "A test missed call gets a text",
+          "checkpoints": [
+            70
+          ],
+          "standard": false
+        },
+        {
+          "task": "Weekly check-in",
+          "how": "Send a short update: done, next, needed.",
+          "owner": "FLS + client",
+          "deliverable": "Update sent",
+          "done_when": "Owner has replied",
+          "checkpoints": [],
+          "standard": true
+        }
+      ]
+    },
+    {
+      "name": "Weeks 5-8: Reviews and first ads",
+      "weeks": "Weeks 5-8",
+      "goal": "Bring in steady calls",
+      "steps": [
+        {
+          "task": "Start review requests",
+          "how": "Text a review link after each cleaning",
+          "owner": "FLS + client",
+          "deliverable": "Review routine",
+          "done_when": "Five requests sent",
+          "checkpoints": [
+            27
+          ],
+          "standard": false
+        },
+        {
+          "task": "Launch the search ad test",
+          "how": "Two services, tight service area",
+          "owner": "FLS",
+          "deliverable": "Live campaign",
+          "done_when": "Calls show up in tracking",
+          "checkpoints": [
+            51,
+            91
+          ],
+          "standard": false
+        },
+        {
+          "task": "Weekly check-in",
+          "how": "Send a short update: done, next, needed.",
+          "owner": "FLS + client",
+          "deliverable": "Update sent",
+          "done_when": "Owner has replied",
+          "checkpoints": [],
+          "standard": true
+        },
+        {
+          "task": "Results review",
+          "how": "Compare today's numbers with the starting numbers.",
+          "owner": "FLS",
+          "deliverable": "Before and after summary",
+          "done_when": "Summary shared with the owner",
+          "checkpoints": [],
+          "standard": true
+        }
+      ]
+    }
+  ],
+  "risks_to_watch": [
+    "Calls go unanswered during cleanings: watch the missed-call count"
+  ],
+  "overview": {
+    "headline": "Your customers already trust you. Now new people need an easy way to find and book you.",
+    "working": [
+      "Strong reviews",
+      "Clear, up-front prices"
+    ],
+    "holding_back": [
+      "A thin Google profile",
+      "Missed calls during cleanings"
+    ],
+    "missing": [
+      "A website with online booking"
+    ],
+    "first_30_days": [
+      "Your website is live",
+      "Your Google profile is complete",
+      "Missed calls get a text back"
+    ],
+    "what_to_expect": "The first month is setup. Calls should build after that, and we'll show you the numbers either way.",
+    "we_need_from_you": [
+      "10 before and after photos",
+      "Your Google account login"
+    ]
+  },
+  "assumptions_to_verify": []
+}

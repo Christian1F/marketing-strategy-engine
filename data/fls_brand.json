@@ -1,0 +1,28 @@
+{
+  "name": "Five Legacy Solutions",
+  "short_name": "FLS",
+  "website": "fivelegacysolutions.com",
+  "phone": "(555) 555-0100",
+  "email": "hello@example.com",
+  "logo": "assets/fls_logo_v5_light_bg.png",
+  "logo_light": "assets/fls_logo_v5.png",
+  "colors_note": "Matches fivelegacysolutions.com (Nov 2026 redesign): black base, blue secondary, green finishing touches; Inter type.",
+  "colors": {
+    "black": "#040507",
+    "green": "#41E094",
+    "green_dark": "#12935A",
+    "blue": "#2A4FD6",
+    "blue_light": "#3D6DFF",
+    "chrome": "#C9D3E6",
+    "primary_blue": "#2A4FD6",
+    "white": "#F2F4F8",
+    "gray": "#A2A2A2"
+  },
+  "use": "Every PDF (cover, header band, headings, cards, checklists) reads this file so client deliverables carry the FLS brand.",
+  "fonts": {
+    "light": "assets/fonts/Inter-Light.ttf",
+    "regular": "assets/fonts/Inter-Regular.ttf",
+    "medium": "assets/fonts/Inter-Medium.ttf",
+    "bold": "assets/fonts/Inter-SemiBold.ttf"
+  }
+}

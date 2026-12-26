@@ -1,0 +1,18 @@
+{
+  "note": "SAMPLE DATA written for this public repo. The production version is private.",
+  "welcome_letter": [
+    "Hi {name},",
+    "Welcome. We're glad to be working with {business}.",
+    "This pack covers what happens first and what we need from you."
+  ],
+  "signoff": "The FLS team",
+  "how_we_work": [
+    "A short update every week.",
+    "A report every month."
+  ],
+  "access_checklist": [
+    "Website login",
+    "Google account for your business profile",
+    "Logo files and photos"
+  ]
+}

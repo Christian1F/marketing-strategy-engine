@@ -1,0 +1,47 @@
+{
+  "note": "SAMPLE DATA written for this public repo. The production version is private.",
+  "channels": {
+    "CRM": {
+      "checkpoints": [
+        69,
+        89
+      ],
+      "means": "One place to track every lead and customer.",
+      "by_model": {
+        "online_ecommerce": "Store customer data connected to email."
+      }
+    },
+    "Lead generation": {
+      "checkpoints": [
+        49,
+        50,
+        68,
+        70
+      ],
+      "means": "Turning interest into booked work.",
+      "by_model": {
+        "local_service": "Referrals and fast replies to calls and messages."
+      }
+    },
+    "SEO": {
+      "checkpoints": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "means": "Being found in search without paying per click.",
+      "by_model": {
+        "local_service": "Business profile, reviews and service pages."
+      }
+    },
+    "Paid ads": {
+      "checkpoints": [
+        51,
+        91
+      ],
+      "means": "Paid traffic, with tracking working first.",
+      "by_model": {}
+    }
+  }
+}

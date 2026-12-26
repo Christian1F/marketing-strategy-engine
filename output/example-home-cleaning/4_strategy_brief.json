@@ -1,0 +1,185 @@
+{
+  "where_they_are_now": "Customers like the work and the reviews show it. New people searching on Google have no website to land on and no way to book (#13, #16). Missed calls go unanswered while the owner is cleaning (#70).",
+  "where_they_want_to_be": "A full schedule two weeks out, calls coming from Google, and business customers who book every month.",
+  "success_metrics": [
+    {
+      "metric": "Google reviews",
+      "current": "18",
+      "target": "50",
+      "timeframe": "12 months",
+      "source": "client stated"
+    },
+    {
+      "metric": "Homes on a recurring schedule",
+      "current": "10",
+      "target": "30",
+      "timeframe": "12 months",
+      "source": "client stated"
+    },
+    {
+      "metric": "Office accounts",
+      "current": "0",
+      "target": "3",
+      "timeframe": "12 months",
+      "source": "client stated"
+    },
+    {
+      "metric": "Cleanings per week",
+      "current": "12-15",
+      "target": "25",
+      "timeframe": "by spring",
+      "source": "client stated"
+    }
+  ],
+  "priorities": [
+    {
+      "rank": 1,
+      "action": "Build a simple website with online booking",
+      "why": "Nowhere to send searchers today (#13, #14, #15, #16)",
+      "marketing_layer": "website",
+      "quick_win": false,
+      "delivered_in": "recommended package"
+    },
+    {
+      "rank": 2,
+      "action": "Ask every customer for a review",
+      "why": "Moves the 50-review goal (#27)",
+      "marketing_layer": "distribution",
+      "quick_win": true,
+      "delivered_in": "recommended package"
+    },
+    {
+      "rank": 3,
+      "action": "Text back missed calls automatically",
+      "why": "Calls are lost during cleanings (#70)",
+      "marketing_layer": "customer",
+      "quick_win": true,
+      "delivered_in": "recommended package"
+    },
+    {
+      "rank": 4,
+      "action": "Create a cleaning offer for small offices",
+      "why": "Goal of 3 office accounts (#113)",
+      "marketing_layer": "campaigns",
+      "quick_win": false,
+      "delivered_in": "add-on project"
+    }
+  ],
+  "industry_factors_to_apply": [
+    "Be ready before spring cleaning season"
+  ],
+  "brand_guardrails": [
+    "Always give the price before work starts",
+    "Never say cheapest",
+    "Never say eco-friendly until products are confirmed"
+  ],
+  "budget_and_timeline_fit": "The package is $1,000 per month. Adding $300 for a small ad test makes $1,300, under the $1,500-$2,500 budget.",
+  "questions_for_client": [
+    "Who answers the phone while you're on a cleaning?"
+  ],
+  "addon_picks": [
+    {
+      "project": "Sales Enablement project",
+      "audit_gap": "#113",
+      "client_reason": "Wants 3 office accounts and has no offer to show them",
+      "expected_result": "A one-page office offer and a follow-up routine",
+      "timing": "after package",
+      "start": "Month 3"
+    }
+  ],
+  "core_channels": [
+    {
+      "channel": "CRM",
+      "current_state": "Contacts live in a phone",
+      "recommendation": "Move contacts into one CRM with rebooking reminders",
+      "status": "later phase",
+      "phase": "Phase 2",
+      "monthly_budget": "TBD",
+      "not_yet_reason": null
+    },
+    {
+      "channel": "Lead generation",
+      "current_state": "Word of mouth only",
+      "recommendation": "Missed-call text-back and faster replies",
+      "status": "in package",
+      "phase": "Phase 1: Foundation",
+      "monthly_budget": "in package fee",
+      "not_yet_reason": null
+    },
+    {
+      "channel": "SEO",
+      "current_state": "Profile exists but is thin",
+      "recommendation": "Complete the profile and collect reviews",
+      "status": "in package",
+      "phase": "Phase 1: Foundation",
+      "monthly_budget": "in package fee",
+      "not_yet_reason": null
+    },
+    {
+      "channel": "Paid ads",
+      "current_state": "Boosted posts brought no calls",
+      "recommendation": "Small local search test once call tracking works",
+      "status": "in package",
+      "phase": "Phase 1: Foundation",
+      "monthly_budget": "$300 ad spend",
+      "not_yet_reason": null
+    }
+  ],
+  "budget_split": {
+    "fls_fees_monthly": "$1,000",
+    "ad_spend_monthly": "$300",
+    "total_monthly": "$1,300",
+    "client_budget": "$1,500-$2,500 per month",
+    "fits": true,
+    "note": "Fits: $1,300 against a budget of $1,500-$2,500 per month."
+  },
+  "phased_plan": [
+    {
+      "name": "Phase 1: Foundation",
+      "timeframe": "Months 1-2",
+      "work": [
+        "Website with booking",
+        "Google profile and review requests",
+        "Missed-call text-back"
+      ],
+      "goals_served": [
+        "Google reviews",
+        "Cleanings per week"
+      ],
+      "estimated_monthly_cost": "$1,000",
+      "ad_spend_monthly": "$300"
+    },
+    {
+      "name": "Phase 2: Repeat and office work",
+      "timeframe": "Months 3-5",
+      "work": [
+        "CRM and rebooking reminders",
+        "Office offer"
+      ],
+      "goals_served": [
+        "Homes on a recurring schedule",
+        "Office accounts"
+      ],
+      "estimated_monthly_cost": "$1,500",
+      "ad_spend_monthly": "$300"
+    }
+  ],
+  "assumptions_to_verify": [
+    {
+      "field": "tools_in_use",
+      "question": "Do you use any booking or CRM software today?",
+      "suggested_answer": "No, just a phone calendar",
+      "if_different": "Connect the new site to it instead of adding a tool"
+    }
+  ],
+  "recommended_package": "Foundation (60-Day)",
+  "proposal_options": [
+    "Entry: Sales Enablement project (One-Time)",
+    "Recommended: Foundation (60-Day)",
+    "Stretch: Launch (90-Day)",
+    "Phased next steps: Sales Enablement project (Month 3)"
+  ],
+  "referrals": [
+    "Finance & Legal Basics (33%) -> refer to a CPA or attorney"
+  ]
+}

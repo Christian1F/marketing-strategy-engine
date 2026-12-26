@@ -1,0 +1,87 @@
+{
+  "source": "SAMPLE DATA written for this public repo. The production version is private. Prices and score bands below are made up.",
+  "scoring_guide": [
+    {
+      "min": 0,
+      "max": 199,
+      "percent": "Under 33%",
+      "meaning": "The basics need work",
+      "package": "Foundation (60-Day)",
+      "also": null
+    },
+    {
+      "min": 200,
+      "max": 349,
+      "percent": "33-58%",
+      "meaning": "Basics are there, few leads coming in",
+      "package": "Launch (90-Day)",
+      "also": null
+    },
+    {
+      "min": 350,
+      "max": 499,
+      "percent": "58-83%",
+      "meaning": "Leads come in, systems are thin",
+      "package": "Growth (6-Month)",
+      "also": null
+    },
+    {
+      "min": 500,
+      "max": 600,
+      "percent": "83%+",
+      "meaning": "Strong and ready to scale",
+      "package": "Legacy (12-Month)",
+      "also": null
+    }
+  ],
+  "ladder": [
+    {
+      "package": "One-Time Projects",
+      "length": "1-6 weeks",
+      "best_for": "A single gap",
+      "price": "$600 per project (sample price)",
+      "billing": "On delivery"
+    },
+    {
+      "package": "Foundation (60-Day)",
+      "length": "60 days",
+      "best_for": "Businesses missing the basics",
+      "price": "$1,000/month for 2 months (sample price)",
+      "billing": "Monthly"
+    },
+    {
+      "package": "Launch (90-Day)",
+      "length": "90 days",
+      "best_for": "Businesses that need leads",
+      "price": "$1,500/month for 3 months (sample price)",
+      "billing": "Monthly"
+    },
+    {
+      "package": "Growth (6-Month)",
+      "length": "6 months",
+      "best_for": "Businesses that need systems",
+      "price": "$2,000/month for 6 months (sample price)",
+      "billing": "Monthly"
+    },
+    {
+      "package": "Legacy (12-Month)",
+      "length": "12 months",
+      "best_for": "Businesses ready to scale",
+      "price": "$2,500/month for 12 months (sample price)",
+      "billing": "Monthly"
+    }
+  ],
+  "extra_scope": {
+    "Foundation": {
+      "checkpoints": [
+        25,
+        27,
+        70
+      ],
+      "why": "Sample rule: local businesses get these from day one.",
+      "applies_if": "local_presence"
+    }
+  },
+  "scoring_note": "Bands use a 600-point scale. Scores are rescaled to it after n/a checkpoints are removed.",
+  "pricing_rule": "Sample prices. Quote them as written."
+}

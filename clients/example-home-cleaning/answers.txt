@@ -1,0 +1,27 @@
+ANSWERS FOR EXAMPLE HOME CLEANING
+Write yes, no, or the real answer after "answer:". Leave it blank if you don't know yet.
+  yes = the "plan assumes" line is right and becomes a fact in intake.json.
+  no / anything else = your words go into intake.json instead.
+Save, then run:  python run.py clients/example-home-cleaning
+Answered questions move into intake.json, turn into "done:" and are never asked again.
+This file is updated every run: open questions on top, answered ones below.
+
+[service_radius] Is 20 miles the farthest you travel for a cleaning?
+  plan assumes: Yes, 20 miles
+  if not: Redraw the service area on the profile and the service pages
+  answer: 
+
+[weekly_capacity] Can you handle 25 cleanings a week without hiring?
+  plan assumes: Yes, 25 a week
+  if not: Slow the campaign down so calls don't go unanswered
+  answer: 
+
+[payment_terms] Can you invoice business customers monthly?
+  plan assumes: Yes, monthly invoices
+  if not: Lead the office offer with pay-per-visit instead
+  answer: 
+
+[tools_in_use] Do you use any booking or CRM software today?
+  plan assumes: No, just a phone calendar
+  if not: Connect the new site to it instead of adding a tool
+  answer: 

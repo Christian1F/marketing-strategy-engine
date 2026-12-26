@@ -1,0 +1,80 @@
+{
+  "business_name": "Example Home Cleaning",
+  "industry": "Home cleaning",
+  "business_model": "local_service",
+  "sells_to": "both",
+  "geography": "local",
+  "location": "Metro Atlanta, GA",
+  "services": [
+    "Weekly and biweekly home cleaning",
+    "Deep cleaning",
+    "Move-out cleaning",
+    "Small office cleaning"
+  ],
+  "price_range": "Home visits from $140; deep cleaning from $260",
+  "ideal_customer": "Busy households that want the same cleaner every visit, and small offices nearby",
+  "competitors": [
+    "National cleaning franchises",
+    "Independent cleaners"
+  ],
+  "what_makes_you_different": "Same cleaner every visit, a flat price before we start, and a photo checklist after",
+  "goals_next_12_months": [
+    "Get 20 more homes on a recurring schedule",
+    "Sign 3 small office accounts",
+    "Reach 50 Google reviews"
+  ],
+  "current_channels": [
+    "Google Business Profile",
+    "Facebook page"
+  ],
+  "revenue_target": "$180k in the next 12 months",
+  "monthly_marketing_budget": "$1,500-$2,500 per month",
+  "timeline": "Wants the schedule full before spring cleaning season (March)",
+  "decision_maker": "Owner",
+  "current_numbers": [
+    {
+      "name": "Google reviews",
+      "current": "18",
+      "target": "50",
+      "timeframe": "12 months"
+    },
+    {
+      "name": "Homes on a recurring schedule",
+      "current": "10",
+      "target": "30",
+      "timeframe": "12 months"
+    },
+    {
+      "name": "Office accounts",
+      "current": "0",
+      "target": "3",
+      "timeframe": "12 months"
+    },
+    {
+      "name": "Cleanings per week",
+      "current": "12-15",
+      "target": "25",
+      "timeframe": "by spring"
+    }
+  ],
+  "results_they_want_to_see": [
+    "Calls from Google instead of only word of mouth",
+    "A full schedule two weeks out"
+  ],
+  "biggest_frustration": "Lots of one-time cleanings that never turn into regular visits",
+  "what_they_tried_before": [
+    "Boosted Facebook posts",
+    "Door hangers"
+  ],
+  "brand_assets": [
+    "Simple logo made online"
+  ],
+  "brand_personality": "Friendly, careful and on time",
+  "words_or_claims_to_avoid": [
+    "cheapest",
+    "eco-friendly (until products are confirmed)"
+  ],
+  "busy_seasons": "Spring, and November through December",
+  "slow_seasons": "Late summer",
+  "notes": "Fictional demo client. Not a real business."
+}
