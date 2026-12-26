@@ -1,6 +1,6 @@
-# Marketing Strategy Engine
+# AI Writes the Marketing Plan. Python Checks the Math.
 
-A Python pipeline that turns a small business's intake answers and a scored growth audit into a marketing plan, a step-by-step work checklist and branded PDF reports.
+Marketing Strategy Engine is a Python pipeline that turns a small business's intake answers and a scored growth audit into a marketing plan, a step-by-step work checklist and branded PDF reports.
 
 I'm Christian Fields. I built it for my consultancy, [Five Legacy Solutions](https://fivelegacysolutions.com) (FLS).
 
