@@ -57,6 +57,12 @@
       "timeframe": "by spring"
     }
   ],
+  "last_90_days": {
+    "leads": 48,
+    "new_customers": 18,
+    "jobs": 170,
+    "revenue": 25500
+  },
   "results_they_want_to_see": [
     "Calls from Google instead of only word of mouth",
     "A full schedule two weeks out"

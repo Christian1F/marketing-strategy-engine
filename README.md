@@ -49,7 +49,8 @@ flowchart LR
 3. **Draft the plan.** Six AI stages run in order. Later stages build on the validated output of earlier ones.
 4. **Enforce the rules.** Python checks each draft and fixes or flags what's wrong.
 5. **Ask about guesses.** Assumptions the AI flags become short yes/no questions. The owner's answers go into the intake as facts.
-6. **Build the reports.** There's an internal copy, a client copy with internal scoring language removed, and a work checklist. A monthly cycle compares new numbers with the client's goals.
+6. **Compare with real results.** Python checks the plan's close rate, lead count, average sale and cost per lead against the client's last 90 days, and flags any the business hasn't reached. If a number is missing, it asks the owner for it.
+7. **Build the reports.** There's an internal copy, a client copy with internal scoring language removed, and a work checklist. A monthly cycle compares new numbers with the client's goals.
 
 ### The rules in action
 
@@ -65,12 +66,23 @@ moved 'Measurement (every stage)' from 'Phase 2: Repeat and office work' to 'Pha
 
 The saved files now hold the corrected plan, so your run won't print these lines.
 
+A plan can add up and still rest on a number the business has never hit. The demo plan keeps one mistake like that, so your run will print this:
+
+```text
+Plan vs. the last 90 days:
+  [GAP] Close rate: the plan assumes 50%, but the last 90 days show 38%. At the real rate, it needs 1.3x the leads for the same number of customers. (Going from 10 to 30 recurring homes)
+  [OK] Average sale: the plan uses $150; the last 90 days show $150. (The 12-month revenue goal)
+```
+
+The engine flags this one instead of fixing it, because only the owner can say whether a better close rate is realistic. The idea came from a reader's comment on LinkedIn.
+
 ## Engineering decisions
 
 | Problem | What I did | Where |
 |---|---|---|
 | Model replies drift from the expected shape | Pydantic schemas validate every reply. A failed reply is retried once with the error included. | [`llm.py`](engine/llm.py), [`schemas.py`](engine/schemas.py) |
 | Plans contradict themselves | Budget math, package scope and scheduling rules run in code | [`stages.py`](engine/stages.py) |
+| A plan can add up but assume rates the client has never hit | Rates are compared with the client's last 90 days, and missing numbers are asked for, not guessed | [`reality.py`](engine/reality.py) |
 | Providers fail or hit rate limits | One wrapper supports OpenAI, Anthropic and Gemini, with backoff on busy errors | [`llm.py`](engine/llm.py) |
 | Re-running everything costs time and money | A SHA-256 fingerprint of the inputs means AI stages rebuild only when something changed | [`run.py`](run.py) |
 | Several stages flag the same guess | Similar questions are merged with union-find, ranked and capped at seven | [`assumptions.py`](engine/assumptions.py) |

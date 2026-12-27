@@ -22,7 +22,8 @@ from .schemas import Intake, AssumptionFlag
 RESEARCH = "FLS research"
 MAX_QUESTIONS = 7
 TAG = re.compile(r"^\s*\[([^\]]+)\]\s*")
-INTAKE_FIELDS = [f for f in Intake.model_fields if f != "business_name"]
+INTAKE_FIELDS = [f for f in Intake.model_fields if f not in ("business_name", "last_90_days")]
+# last_90_days is filled by its own number questions (reality.py), never by a yes/no question.
 
 # Fallback when the AI's field is missing or not a real intake field: first match wins.
 FIELD_HINTS = [
@@ -177,8 +178,11 @@ def merge(by_stage: list[tuple[str, list]], threshold: float = 0.5,
 
 
 def collect(intake, industry, business, customer, brief, system=None,
-            cleared: list[str] | None = None) -> list[Assumption]:
-    """The checklist: merged, answered ones removed, client questions ranked and capped."""
+            cleared: list[str] | None = None, numbers: list[Assumption] | None = None) -> list[Assumption]:
+    """The checklist: merged, answered ones removed, client questions ranked and capped.
+    numbers: the 90-day questions (reality.py). They skip merging, because they are alike
+    on purpose, and take the first places under the cap."""
+    numbers = numbers or []
     ignore = context_words(intake.location, intake.industry, intake.business_name, business.service_area)
     stages = [("Industry", industry.assumptions_to_verify),
               ("Business", business.assumptions_to_verify),
@@ -196,9 +200,9 @@ def collect(intake, industry, business, customer, brief, system=None,
     client = [a for a in items if a.field != RESEARCH]
     client.sort(key=lambda a: (bool(a.if_different), len(a.sources)), reverse=True)
     for i, a in enumerate(client):
-        a.ask = i < MAX_QUESTIONS
+        a.ask = i < MAX_QUESTIONS - len(numbers)
     order = {f: i for i, f in enumerate(INTAKE_FIELDS + [RESEARCH])}
-    return sorted(items, key=lambda a: (not a.ask, order.get(a.field, 99)))
+    return numbers + sorted(items, key=lambda a: (not a.ask, order.get(a.field, 99)))
 
 
 def by_field(checklist: list[Assumption]) -> list[tuple[str, list[Assumption]]]:

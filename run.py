@@ -23,6 +23,7 @@ from engine.schemas import (load_intake, AuditResult, IndustryProfile, BusinessP
 from engine import stages
 from engine import assumptions
 from engine import answers
+from engine import reality
 from engine import playbook as playbook_mod
 
 AI_STAGES = ["1_industry_profile.json", "2_business_profile.json",
@@ -139,7 +140,8 @@ def main():
 
     raw = sum(len(m.assumptions_to_verify) for m in (industry, business, customer, brief, system))
     checklist = assumptions.collect(intake, industry, business, customer, brief, system,
-                                    cleared=answers.cleared(answers_file))
+                                    cleared=answers.cleared(answers_file),
+                                    numbers=reality.questions(intake, system))
     (out / "assumptions_to_verify.txt").write_text(
         assumptions.checklist_text(intake, checklist, str(answers_file)))
     new_q = answers.sync(answers_file, checklist, intake.business_name, client_dir)
@@ -169,6 +171,14 @@ def main():
     sor = next((t.tool for t in system.tech_stack if t.system_of_record), "none")
     print(f"  System of record: {sor} | {len(system.tracking_plan)} things tracked | "
           f"{len(system.kpi_scorecard)} KPIs | software about {system.stack_monthly_total}/month")
+    print("Plan vs. the last 90 days:")
+    findings = reality.check(intake, system)
+    for f in findings:
+        print(f"  [{f.status.upper()}] {f.message} ({f.where})")
+    if not findings:
+        print("  the plan states no close rate, lead count, average sale or cost per lead to compare")
+    for note in reality.data_notes(intake):
+        print(f"  NOTE: {note}")
     print("FLS playbook:")
     for ph in book.phases:
         std = sum(1 for x in ph.steps if x.standard)
@@ -179,7 +189,7 @@ def main():
           f"{len(checklist) - len(ask) - len(research)} kept as assumed, {len(research)} for FLS research")
     for fld, items in assumptions.by_field(checklist):
         print(f"  {len(items):>2}  -> intake.json {fld}")
-    open_q = sum(1 for e in answers.read(answers_file) if not e.answer)
+    open_q = sum(1 for e in answers.read(answers_file) if answers.is_open(e))
     print(f"  {new_q} new question(s) added. Unanswered in {answers_file}: {open_q}")
     print(f"  Details: {out}/assumptions_to_verify.txt")
     print(f"Outputs in {out}/")

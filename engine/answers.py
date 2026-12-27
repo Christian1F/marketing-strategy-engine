@@ -17,6 +17,7 @@ from datetime import date
 from pathlib import Path
 
 from .assumptions import RESEARCH, field_kind
+from . import reality
 
 HEADER = """ANSWERS FOR {name}
 Write yes, no, or the real answer after "answer:". Leave it blank if you don't know yet.
@@ -70,7 +71,17 @@ def read(path: Path) -> list[Entry]:
 
 def cleared(path: Path) -> list[str]:
     """Questions the owner already answered: never ask them again."""
-    return [e.question for e in read(path) if e.done or e.answer]
+    return [e.question for e in read(path) if (e.done or e.answer) and not _is_number(e)]
+
+
+def _is_number(e: Entry) -> bool:
+    """A 90-day question: the answer is a number for last_90_days, not a sentence."""
+    return e.field.startswith(reality.PREFIX)
+
+
+def is_open(e: Entry) -> bool:
+    """Still needs an answer. A 90-day answer we couldn't read stays open."""
+    return not e.done and (not e.answer or _is_number(e))
 
 
 def _fact(e: Entry) -> str:
@@ -88,7 +99,24 @@ def apply(path: Path, intake_path: Path) -> int:
     if not todo:
         return 0
     data = json.loads(intake_path.read_text())
+    unclear = []
     for e in todo:
+        if _is_number(e):
+            key = e.field[len(reality.PREFIX):]
+            kind, value = reality.read_answer(e.answer)
+            if kind == "unclear" or key not in reality.QUESTIONS:
+                print(f"  couldn't read '{e.answer}' as a 90-day total. Write one number, or don't know: {e.question}")
+                unclear.append(e)
+                continue
+            recent = data.get("last_90_days") or {}
+            if kind == "number":
+                recent[key] = value
+                recent["as_of"] = date.today().isoformat()
+            else:
+                recent["not_tracked"] = sorted({*recent.get("not_tracked", []), key})
+            data["last_90_days"] = recent
+            print(f"  answer added to intake.json -> {e.field}: {f'{value:g}' if kind == 'number' else 'not tracked'}")
+            continue
         fact = _fact(e)
         # Lists that are catalogs (what they sell, their goals, competitors) shouldn't get
         # sentences mixed in: those answers go to notes.
@@ -109,6 +137,9 @@ def apply(path: Path, intake_path: Path) -> int:
             data["notes"] = f"{old} {fact}".strip() if old else fact
             where = "notes"
         print(f"  answer added to intake.json -> {where}: {fact[:80]}")
+    todo = [e for e in todo if e not in unclear]
+    if not todo:
+        return 0
     intake_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
     lines = path.read_text().splitlines()
@@ -125,7 +156,7 @@ def sync(path: Path, checklist, client_name: str, client_dir: Path) -> int:
     already typed), answered ones below. Returns how many questions are new."""
     old = read(path)
     by_q = {e.question.lower(): e for e in old}
-    answered = [e for e in old if e.done or e.answer]
+    answered = [e for e in old if not is_open(e)]
     current = [a for a in checklist if a.ask and a.field != RESEARCH and a.text.lower() not in
                {e.question.lower() for e in answered}]
     new = sum(1 for a in current if a.text.lower() not in by_q)
@@ -144,7 +175,8 @@ def sync(path: Path, checklist, client_name: str, client_dir: Path) -> int:
             out.append(f"  plan assumes: {a.suggested}")
         if a.if_different:
             out.append(f"  if not: {a.if_different}")
-        out.append("  answer: ")
+        typed = by_q.get(a.text.lower())
+        out.append(f"  answer: {typed.answer if typed else ''}")
     if answered:
         out += ["", ANSWERED]
         for e in answered:

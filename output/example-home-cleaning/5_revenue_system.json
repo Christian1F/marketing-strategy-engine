@@ -160,6 +160,18 @@
     }
   ],
   "stack_monthly_total": "to confirm",
+  "plan_rates": [
+    {
+      "kind": "close_rate",
+      "value": "50%",
+      "used_for": "Going from 10 to 30 recurring homes"
+    },
+    {
+      "kind": "average_sale",
+      "value": "$150",
+      "used_for": "The 12-month revenue goal"
+    }
+  ],
   "assumptions_to_verify": [
     {
       "field": "FLS research",

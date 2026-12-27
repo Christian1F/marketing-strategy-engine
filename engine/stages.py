@@ -527,6 +527,9 @@ into paying, repeat customers, plus how every stage gets measured.
 - kpi_scorecard: 5-12 metrics across the areas listed, including at least one each for
   Acquisition, Conversion and Retention or Reputation. Use the client's baseline numbers
   where given; otherwise "start tracking".
+- plan_rates: every close rate, monthly lead count, average sale or cost per lead that the
+  goals or budget depend on, even if you only assumed it. Use the client's last_90_days
+  numbers when given. Code compares each rate with them, so list the rate you really used.
 - tech_stack: one system of record (system_of_record true) and the tools connected to it.
   Each function appears once; no two tools doing the same job. Prefer tools the client
   already uses. Fit the client's budget; software costs are estimates.

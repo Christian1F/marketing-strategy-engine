@@ -567,15 +567,28 @@ def _build(client_dir: Path, internal: bool) -> Path:
 
     # Internal only
     if internal:
-        from . import answers as answers_mod, benchmarks as verified
+        from . import answers as answers_mod, benchmarks as verified, reality
         answers_file = client_dir / "answers.txt"
         checklist = collect(intake, industry, business, customer, brief, system,
-                            cleared=answers_mod.cleared(answers_file))
+                            cleared=answers_mod.cleared(answers_file),
+                            numbers=reality.questions(intake, system))
         ask = [a for a in checklist if a.ask and a.field != RESEARCH]
         later = [a for a in checklist if not a.ask and a.field != RESEARCH]
         research = [a for a in checklist if a.field == RESEARCH]
         done = [e for e in answers_mod.read(answers_file) if e.done]
-        story += [PageBreak(), P("Internal: assumptions to verify", "h1"),
+        findings = reality.check(intake, system)
+        gaps = sum(f.status == "gap" for f in findings)
+        story += [PageBreak(), P("Internal: plan vs. the last 90 days", "h1"),
+                  callout(f"{gaps} rate(s) in this plan are better than the business has managed in the last 90 days. "
+                          "Settle them with the owner before sharing the plan." if gaps
+                          else "No gaps found in the rates that could be compared." if any(f.status != "no data" for f in findings)
+                          else "Nothing could be compared yet.", RED if gaps else None)]
+        if findings:
+            story.append(table([["Result", "What we found", "Where it's used"]] +
+                               [[f.status, f.message, f.where] for f in findings],
+                               [0.9 * inch, 4.0 * inch, 2.1 * inch]))
+        story += bullets(reality.data_notes(intake))
+        story += [Spacer(1, 10), P("Internal: assumptions to verify", "h1"),
                   callout(f"{len(ask)} questions for the client. Answer them in clients/{client_dir.name}/answers.txt "
                           "(yes, no, or the real answer) and run python run.py again: answers go into "
                           "intake.json and are never asked again.", RED)]

@@ -46,6 +46,17 @@ class Metric(BaseModel):
     timeframe: Optional[str] = None
 
 
+class RecentNumbers(BaseModel):
+    """What really happened in the last 90 days. Totals, not weekly or monthly averages."""
+    leads: Optional[float] = Field(default=None, ge=0, description="New people who got in touch (calls, messages, forms)")
+    new_customers: Optional[float] = Field(default=None, ge=0, description="How many of those leads became paying customers")
+    jobs: Optional[float] = Field(default=None, ge=0, description="All paid jobs or orders, repeat customers included")
+    revenue: Optional[float] = Field(default=None, ge=0, description="Dollars taken in from those jobs")
+    ad_spend: Optional[float] = Field(default=None, ge=0, description="Dollars spent on ads")
+    as_of: Optional[str] = Field(default=None, description="Date the numbers were given, YYYY-MM-DD")
+    not_tracked: List[str] = Field(default=[], description="Numbers the owner said they don't know")
+
+
 class Intake(BaseModel):
     """Answers from the 30-minute discovery call plus the intake form."""
     business_name: str
@@ -73,6 +84,7 @@ class Intake(BaseModel):
 
     # Where they are now vs. what they want to see
     current_numbers: List[Metric] = Field(default=[], description="Baseline numbers they shared")
+    last_90_days: Optional[RecentNumbers] = Field(default=None, description="Real totals the plan's rates are checked against")
     results_they_want_to_see: List[str] = Field(default=[], description="In their words: what success looks like")
     biggest_frustration: Optional[str] = None
     what_they_tried_before: List[str] = []
@@ -321,6 +333,14 @@ class KPI(BaseModel):
     review: Literal["weekly", "monthly", "quarterly"]
 
 
+class PlanRate(BaseModel):
+    """A rate the plan depends on, compared in code with the client's last 90 days."""
+    kind: Literal["close_rate", "leads_per_month", "average_sale", "cost_per_lead"] = Field(
+        description="close_rate = share of all new leads that become paying customers")
+    value: str = Field(description="The number the plan uses today, e.g. '30%', '25', '$180'")
+    used_for: str = Field(description="What in the plan depends on it")
+
+
 class Tool(BaseModel):
     function: str = Field(description="The job it does, e.g. 'CRM and automation', 'call tracking'")
     tool: str
@@ -339,6 +359,7 @@ class RevenueSystem(BaseModel):
     kpi_scorecard: List[KPI] = Field(min_length=5, max_length=12)
     tech_stack: List[Tool] = Field(min_length=3, max_length=12)
     stack_monthly_total: str = Field(description="Approximate total software cost per month; an ESTIMATE")
+    plan_rates: List[PlanRate] = Field(default=[], description="Every rate the plan's goals or budget depend on, stated or implied")
     assumptions_to_verify: List[AssumptionFlag] = []
 
 
